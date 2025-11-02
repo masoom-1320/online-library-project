@@ -1,0 +1,671 @@
+/* style.css - main stylesheet */
+
+/* basic setup */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* makes layout easier */
+}
+
+body {
+    font-family: Arial, sans-serif; /* standard font */
+    line-height: 1.6;
+    background-color: #f4f4f4; /* light grey background */
+}
+
+/* main header style */
+header {
+    background: #333;
+    color: #fff;
+    padding: 1rem 0;
+    text-align: center;
+}
+
+/* nav bar style */
+nav {
+    background: #444;
+    padding: 0.5rem;
+    text-align: center; /* center the nav links */
+}
+
+nav ul {
+    list-style: none; /* removes the bullet points */
+}
+
+nav ul li {
+    display: inline-block; /* makes the list items horizontal */
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none; /* removes underline */
+    font-size: 18px;
+}
+
+/* hover effect for nav links */
+nav ul li a:hover {
+    color: #f0a500; /* a random highlight color */
+}
+
+/* special style for the login button */
+.login-link {
+    background: #f0a500;
+    color: #333;
+    padding: 5px 10px;
+    border-radius: 3px;
+    font-weight: bold;
+}
+.login-link:hover {
+    background: #fff;
+    color: #333; /* make it swap colors on hover */
+}
+
+
+/* main content area */
+main {
+    width: 80%; /* not full width */
+    margin: 20px auto; /* center it on the page */
+}
+
+/* styling for the new homepage sections */
+main section {
+    background: #fff; /* white background for sections */
+    margin-bottom: 20px; /* space between sections */
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+main section h2 {
+    margin-bottom: 15px;
+    border-bottom: 2px solid #f4f4f4; /* light line under heading */
+    padding-bottom: 5px;
+}
+
+/* carousel placeholder - now replaced by real styles */
+.carousel-container {
+    width: 100%;
+    /* height: 250px; */ /* Replaced by carousel styles */
+    /* background: #eee; */ /* Replaced by carousel styles */
+    /* display: flex; */ /* Replaced by carousel styles */
+    /* justify-content: center; */ /* Replaced by carousel styles */
+    /* align-items: center; */ /* Replaced by carousel styles */
+    /* color: #777; */ /* Replaced by carousel styles */
+    /* font-size: 1.5rem; */ /* Replaced by carousel styles */
+}
+
+/* review card placeholder */
+.review-card {
+    background: #f9f9f9;
+    border: 1px solid #eee;
+    padding: 15px;
+    margin-bottom: 10px;
+}
+
+.review-card p {
+    font-style: italic; /* make reviews italic */
+}
+
+
+/* styling the footer */
+footer {
+    text-align: center;
+    padding: 1rem 0;
+    background: #333;
+    color: #fff;
+    margin-top: 20px;
+}
+
+/* --- Login Page Styles --- */
+
+.login-container {
+    background: #fff;
+    width: 100%;
+    max-width: 450px; /* limit the width of the form */
+    margin: 20px auto; /* center the form */
+    padding: 30px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1); /* nice little shadow */
+}
+
+.login-container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* styles for each input group (label + input) */
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block; /* makes label appear on its own line */
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #555;
+}
+
+.form-group input {
+    width: 100%; /* make input fill the container */
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    font-size: 16px;
+}
+
+/* style for the submit button */
+.submit-btn {
+    width: 100%;
+    padding: 12px;
+    background: #5cb85c; /* a green color for submit */
+    border: none;
+    color: #fff;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer; /* show hand on hover */
+    border-radius: 3px;
+}
+
+.submit-btn:hover {
+    background: #4cae4c; /* slightly darker green on hover */
+}
+
+/* text at the bottom of the form */
+.form-text {
+    text-align: center;
+    margin-top: 20px;
+    color: #777;
+}
+
+.form-text a {
+    color: #f0a500; /* use our theme color for the link */
+    text-decoration: none;
+}
+
+.form-text a:hover {
+    text-decoration: underline;
+}
+
+/* --- Book Gallery Styles (for books.html) --- */
+
+.book-gallery {
+    margin-top: 20px;
+    
+    /* using flexbox to arrange the cards! */
+    display: flex;
+    flex-wrap: wrap; /* allows cards to wrap to the next line */
+    justify-content: center; /* center the cards */
+    gap: 20px; /* adds space between the cards */
+}
+
+/* individual book card style */
+.book-card {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 5px; /* rounded corners */
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1); /* simple shadow */
+    width: 200px; /* fixed width for each card */
+    padding: 15px;
+    text-align: center;
+    transition: transform 0.2s; /* add a small effect on hover */
+}
+
+.book-card:hover {
+    transform: translateY(-5px); /* lift the card up a bit on hover */
+}
+
+.book-card img {
+    width: 100%; /* make image fill the card width */
+    height: 250px; /* fixed height */
+    object-fit: cover; /* makes the image cover the area, not stretch */
+    border-bottom: 1px solid #eee;
+    margin-bottom: 10px;
+}
+
+.book-card h3 {
+    font-size: 1.1rem;
+    margin-bottom: 5px;
+    color: #333;
+}
+
+.book-card p {
+    font-size: 0.9rem;
+    color: #666;
+    margin-bottom: 15px;
+}
+
+/* style for the 'Read Now' button */
+.read-btn {
+    display: inline-block;
+    background: #f0a500; /* same as nav hover color */
+    color: #333;
+    padding: 8px 12px;
+    text-decoration: none;
+    border-radius: 3px;
+    font-weight: bold;
+}
+
+.read-btn:hover {
+    background: #333;
+    color: #fff;
+}
+
+/* --- Reading Page Styles (for read.html) --- */
+
+.reading-pane {
+    background: #fff;
+    max-width: 800px; /* set a max width for comfortable reading */
+    margin: 20px auto; /* center it */
+    padding: 40px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.reading-pane h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 2rem;
+}
+
+.reading-pane p {
+    font-family: 'Georgia', serif; /* a classic book font */
+    font-size: 1.1rem;
+    line-height: 1.8; /* more space between lines */
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* --- Carousel Styles (for index.html) --- */
+
+.carousel-container {
+    /* remove the placeholder styles */
+    height: auto; /* let content decide height */
+    background: #333; /* dark background for contrast */
+    
+    /* key carousel styles */
+    position: relative; /* needed for absolute positioning buttons */
+    overflow: hidden; /* hides slides that aren't active */
+    max-width: 600px; /* give it a max width */
+    margin: auto; /* center it */
+    border-radius: 5px;
+}
+
+.carousel-slide {
+    display: none; /* hide all slides by default */
+    text-align: center;
+}
+
+.carousel-slide.active {
+    display: block; /* show the active slide */
+    animation: fade 0.5s; /* simple fade in animation */
+}
+
+/* animation for the fade effect */
+@keyframes fade {
+    from {opacity: 0.4}
+    to {opacity: 1}
+}
+
+.carousel-slide img {
+    width: 100%;
+    max-height: 400px; /* set a max height for the image */
+    object-fit: contain; /* make sure image fits, not stretches */
+}
+
+.carousel-caption {
+    background: rgba(0, 0, 0, 0.6); /* semi-transparent black bg */
+    color: #fff;
+    padding: 15px;
+}
+
+.carousel-caption h3 {
+    margin: 0;
+    padding: 0;
+}
+
+.carousel-caption p {
+    margin: 5px 0 0;
+}
+
+/* Next & previous buttons */
+.prev, .next {
+    cursor: pointer;
+    position: absolute; /* position them over the image */
+    top: 50%;
+    width: auto;
+    margin-top: -22px; /* vertically center them */
+    padding: 16px;
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+    user-select: none; /* prevent text selection */
+    background: rgba(0,0,0,0.3);
+}
+
+/* This is the new/fixed part */
+.prev {
+    left: 0;
+    border-radius: 0 3px 3px 0; /* rounds the right corners */
+}
+
+/* Position the "next button" on the right */
+.next {
+    right: 0;
+    border-radius: 3px 0 0 3px; /* rounds the left corners */
+}
+
+/* On hover, add a black background */
+.prev:hover, .next:hover {
+    background-color: rgba(0,0,0,0.8);
+}
+
+/* --- Featured Books Section Styles --- */
+
+#featured-books {
+    /* this is a 'main section' so we can reuse the old style */
+    background: #fff;
+    margin-bottom: 20px;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+#featured-books h2 {
+    /* make this heading centered */
+    text-align: center;
+    margin-bottom: 25px;
+    border-bottom: 2px solid #f4f4f4;
+    padding-bottom: 5px;
+}
+
+/* Style for the 'View All' link container */
+.view-all-link {
+    text-align: center;
+    margin-top: 30px;
+}
+
+/* A new 'primary button' style */
+.btn-primary {
+    display: inline-block;
+    background: #f0a500; /* our theme color */
+    color: #333;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.btn-primary:hover {
+    background: #333;
+    color: #fff;
+}
+
+/* --- Homepage Side-by-Side Layout --- */
+
+.home-layout-row {
+    display: flex; /* The magic! Puts children side-by-side */
+    gap: 20px; /* Adds a nice space between the two columns */
+    align-items: flex-start; /* Aligns them to the top */
+}
+
+.home-layout-col {
+    flex: 1; /* Makes each column take up equal space */
+    
+    /* We have to move the styles from 'main section' here */
+    background: #fff;
+    margin-bottom: 20px;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+/* --- FIX --- */
+/* We need to STOP the old 'main section' from adding
+   a background and border to the sections INSIDE our new layout. */
+
+.home-layout-row section {
+    /* Reset these styles */
+    background: none;
+    margin-bottom: 0;
+    padding: 0;
+    border: none;
+    border-radius: 0;
+}
+
+/* ... (all your existing styles are above this) ... */
+
+/* --- NEW CONTACT SECTION STYLES --- */
+
+#contact-section {
+    background: #2c3e50; /* Dark blue-grey background */
+    color: #ecf0f1; /* Light text color */
+    padding: 60px 0;
+}
+
+.contact-container {
+    width: 80%;
+    margin: auto;
+    display: flex;
+    flex-wrap: wrap; /* Allow wrapping on small screens */
+    gap: 40px; /* Space between columns */
+}
+
+.contact-info, .contact-form {
+    flex: 1; /* Each column takes up 50% of the space */
+    min-width: 300px; /* Prevent them from getting too squished */
+}
+
+.contact-info h3, .contact-form h3 {
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    color: #fff;
+}
+
+.contact-info p {
+    margin-bottom: 20px;
+    line-height: 1.7;
+    color: #bdc3c7; /* Lighter grey for description */
+}
+
+.contact-form h3 {
+    position: relative;
+    padding-bottom: 10px;
+}
+
+/* This creates the blue underline */
+.contact-form h3::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 50px;
+    height: 4px;
+    background: #3498db; /* The blue accent color */
+}
+
+.contact-info ul {
+    list-style: none;
+    padding: 0;
+}
+
+.contact-info ul li {
+    margin-bottom: 15px;
+    font-size: 1.1rem;
+    display: flex;
+    align-items: center;
+    color: #ecf0f1;
+}
+
+.contact-info ul li i {
+    font-size: 1.2rem;
+    margin-right: 15px;
+    color: #3498db; /* Blue icons */
+    width: 20px;
+    text-align: center;
+}
+
+/* Re-using your .form-group style but for the dark background */
+#contact-section .form-group {
+    margin-bottom: 15px; /* Use existing style */
+}
+
+#contact-section .form-group input,
+#contact-section .form-group textarea {
+    width: 100%;
+    background: #34495e; /* Darker input background */
+    color: #ecf0f1; /* Light text */
+    border: 1px solid #566573;
+    padding: 12px;
+    border-radius: 3px;
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+}
+
+/* Fix placeholder text color for dark background */
+#contact-section .form-group input::placeholder,
+#contact-section .form-group textarea::placeholder {
+    color: #bdc3c7;
+}
+
+#contact-section .form-group textarea {
+    resize: vertical; /* Allow user to resize height */
+    min-height: 100px;
+}
+
+.submit-btn-contact {
+    width: 100%;
+    padding: 12px;
+    background: #3498db; /* Blue submit button */
+    border: none;
+    color: #fff;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 3px;
+    transition: background 0.3s;
+}
+
+.submit-btn-contact:hover {
+    background: #2980b9; /* Darker blue on hover */
+}
+
+/* --- UPDATED FOOTER STYLES --- */
+footer {
+    background: #1c1c1c; /* Even darker for the bottom bar */
+    color: #aaa;
+    text-align: center;
+    padding: 20px 0;
+}
+
+.social-icons {
+    margin-bottom: 15px;
+}
+
+.social-icons a {
+    color: #fff;
+    font-size: 1.5rem;
+    margin: 0 12px;
+    transition: color 0.3s;
+}
+
+.social-icons a:hover {
+    color: #3498db; /* Blue hover */
+}
+
+footer p {
+    margin: 0;
+    font-size: 0.9rem;
+}
+
+/* ... all your other styles are above this ... */
+
+/* --- Search Bar Styles (for books.html) --- */
+
+#search-form {
+    display: flex; /* Makes the input and button sit side-by-side */
+    width: 100%;
+    max-width: 600px; /* Limit the width of the search bar */
+    margin: 20px auto 30px; /* Center it with space */
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    overflow: hidden; /* To contain the button's style */
+}
+
+#search-input {
+    flex-grow: 1; /* Makes the input field take up all available space */
+    border: none;
+    padding: 15px;
+    font-size: 1rem;
+    color: #333;
+}
+
+/* Removes the default blue outline when you click on it */
+#search-input:focus {
+    outline: none;
+}
+
+/* We have to adjust the btn-primary style slightly */
+/* to make it fit inside the search bar */
+#search-form .btn-primary {
+    border-radius: 0; /* Remove rounding on the left side */
+    font-size: 1rem;
+    padding: 15px 20px;
+}
+
+/* ... all your other styles are above this ... */
+
+/* --- About Page Styles --- */
+
+.about-container {
+    background: #fff;
+    padding: 30px 40px;
+    margin: 20px auto;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    max-width: 900px; /* Limit width for readability */
+}
+
+.about-container h2 {
+    text-align: center;
+    border-bottom: 2px solid #f4f4f4;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+.about-container h3 {
+    font-size: 1.5rem;
+    color: #333;
+    margin-top: 30px;
+    margin-bottom: 10px;
+}
+
+.about-container p {
+    font-size: 1.1rem;
+    line-height: 1.7;
+    margin-bottom: 15px;
+    color: #555;
+}
+
+.tech-list {
+    list-style: none;
+    padding: 0;
+}
+
+.tech-list li {
+    font-size: 1.05rem;
+    line-height: 1.6;
+    background: #f9f9f9;
+    border: 1px solid #eee;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 3px;
+}
+
+.tech-list li strong {
+    color: #f0a500; /* Use our theme color */
+}

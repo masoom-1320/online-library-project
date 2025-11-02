@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - My Online Library</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <h1>Welcome to the Library</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="books.html">Books</a></li>
+            <li><a href="./about.html">About</a></li>
+            <li><a href="login.html" class="login-link">Login</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        
+        <div class="login-container">
+            <form id="login-form">
+                <h2>Member Login</h2>
+                
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password" required>
+                </div>
+
+                <button type="submit" class="submit-btn">Login</button>
+                
+                <p class="form-text">
+                     Don't have an account? <a href="signup.html">Sign up here</a>
+                </p>
+            </form>
+        </div>
+
+    </main>
+
+    <section id="contact-section">
+    <div class="contact-container">
+        
+        <div class="contact-info">
+            <h3>Let's Connect</h3>
+            <p>Feel free to get in touch with me. I'm always open to discussing new projects or ideas.</p>
+            <ul>
+                <li><i class="fa-solid fa-envelope"></i> masoomali9345@gmail.com</li>
+                <li><i class="fa-solid fa-phone"></i> +91 8100483530</li>
+                <li><i class="fa-solid fa-location-dot"></i> Kolkata, West Bengal</li>
+            </ul>
+        </div>
+
+        <div class="contact-form">
+            <h3>Contact Me</h3>
+            <form id="main-contact-form">
+                <div class="form-group">
+                    <input type="text" name="name" placeholder="Your Name" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" name="email" placeholder="Your Email" required>
+                </div>
+                <div class="form-group">
+                    <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="submit-btn-contact">Send Message</button>
+            </form>
+        </div>
+
+    </div>
+</section>
+<footer>
+    <div class="social-icons">
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+        <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+    </div>
+    <p>&copy; 2025 My Online Library. All Rights Reserved.</p>
+</footer>
+    <script src="global.js"></script>
+    <script src="login.js"></script>
+</body>
+</html>

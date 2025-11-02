@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - My Online Library</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <h1>Welcome to the Library</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="books.html">Books</a></li>
+            <li><a href="about.html">About</a></li> <li><a href="login.html" class="login-link">Login</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="about-container">
+            <h2>About This Project</h2>
+            <p>
+                This Online Library is a full-stack web application built from scratch as a college project. The goal was to create a dynamic, database-driven website where users can securely sign up, log in, browse a collection of books, and read them directly in the browser.
+            </p>
+
+            <h3>Technologies Used</h3>
+            <p>This project is split into two main parts: a frontend and a backend.</p>
+            
+            <ul class="tech-list">
+                <li>
+                    <strong><u><b>Frontend</b></u>:</strong>
+                    Built with HTML5, CSS3 (using Flexbox for layouts), and modern JavaScript (ES6+). It handles all user interaction, page rendering, and API calls to the server.
+                </li>
+                <li>
+                    <strong><u><b>Backend</b></u>:</strong>
+                    Powered by <strong>Node.js</strong> and the <strong>Express.js</strong> framework. This server handles API requests, user authentication, and communicates with the database.
+                </li>
+                <li>
+                    <strong><u><b>Database</b></u>:</strong>
+                    A <strong>MySQL</strong> database is used to store all user and book data. Passwords are securely hashed using <strong>bcrypt</strong> before being stored.
+                </li>
+                <li>
+                    <strong><b><u>Core Features</u></b>:</strong>
+                    Full user authentication (signup & login), protected routes, a dynamic book gallery, a database-driven reading page, and a live search function.
+                </li>
+            </ul>
+
+            <h3>About me</h3>
+            <p>
+                I am a B.Tech Computer Science student in GNIT. I built this project to practice my full-stack development skills and create a portfolio piece.
+            </p>
+        </div>
+    </main>
+
+
+     <section id="contact-section">
+    <div class="contact-container">
+        
+        <div class="contact-info">
+            <h3>Let's Connect</h3>
+            <p>Feel free to get in touch with me. I'm always open to discussing new projects or ideas.</p>
+            <ul>
+                <li><i class="fa-solid fa-envelope"></i> masoomali9345@gmail.com</li>
+                <li><i class="fa-solid fa-phone"></i> +91 8100483530</li>
+                <li><i class="fa-solid fa-location-dot"></i> Kolkata, West Bengal</li>
+            </ul>
+        </div>
+
+        <div class="contact-form">
+            <h3>Contact Me</h3>
+            <form id="main-contact-form">
+                <div class="form-group">
+                    <input type="text" name="name" placeholder="Your Name" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" name="email" placeholder="Your Email" required>
+                </div>
+                <div class="form-group">
+                    <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="submit-btn-contact">Send Message</button>
+            </form>
+        </div>
+
+    </div>
+</section>
+
+    <footer>
+    <div class="social-icons">
+        <a href="https://www.instagram.com/masoom_ali_0_0" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://wa.me/918100483530" aria-label="Whatsapp"><i class="fa-brands fa-whatsapp"></i></a>
+        <a href="https://www.linkedin.com/in/sk-masoom-ali-a91477387/" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+    </div>
+    <p>&copy; 2025 My Online Library. All Rights Reserved.</p>
+</footer>
+
+    <script src="global.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
